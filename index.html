@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>image2css</title>
+<link rel="stylesheet" href="logo.css">
+<style>
+body { font-family: sans-serif; padding: 20px; }
+.preview { border:1px solid #ccc; display:inline-block; width: 80%;}
+body{background-color: black;}
+</style>
+</head>
+<body>
+<div class="logo"></div>
+<button id="loadBtn">画像読み込み</button>
+<button id="convertBtn">生成</button>
+<button id="saveCssBtn">CSS保存</button>
+<button id="saveHtmlBtn">HTML保存</button>
+<br>
+<div id="preview"></div>
+<script src="renderer.js"></script>
+</body>
+</html>
